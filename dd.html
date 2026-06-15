@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Inquiry | Premium Business Card</title>
+    <style>
+        /* Modern Reset & Beautiful Background Gradient */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Beautiful Container Card */
+        .container {
+            max-width: 480px;
+            width: 100%;
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 35px;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        /* Profile Photo Styles */
+        .profile-section {
+            position: relative;
+            margin-bottom: 25px;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #38bdf8;
+            box-shadow: 0 8px 24px rgba(56, 189, 248, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.05);
+        }
+
+        h2 {
+            font-size: 24px;
+            margin: 10px 0 5px 0;
+            color: #fff;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: #38bdf8;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        /* Contact Numbers Layout */
+        .contact-box {
+            background: rgba(15, 23, 42, 0.6);
+            border-radius: 16px;
+            padding: 15px;
+            margin-bottom: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .contact-method {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 10px;
+            font-size: 15px;
+        }
+
+        .contact-method:not(:last-child) {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .network-label {
+            color: #94a3b8;
+            font-weight: 500;
+        }
+
+        .contact-method a {
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s ease;
+        }
+
+        .contact-method a:hover {
+            color: #7dd3fc;
+        }
+
+        /* Inquiry Form Inputs Styling */
+        h3 {
+            font-size: 18px;
+            color: #fff;
+            text-align: left;
+            margin-bottom: 15px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 500;
+            font-size: 13px;
+            color: #94a3b8;
+        }
+
+        input[type="text"], textarea {
+            width: 100%;
+            padding: 12px 16px;
+            background: rgba(15, 23, 42, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            box-sizing: border-box;
+            color: #fff;
+            font-family: inherit;
+            font-size: 14px;
+            transition: all 0.2s ease;
+        }
+
+        input[type="text"]:focus, textarea:focus {
+            outline: none;
+            border-color: #38bdf8;
+            box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
+        }
+
+        textarea {
+            resize: none;
+            height: 90px;
+        }
+
+        /* Beautiful Messenger Button */
+        .msg-btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            width: 100%;
+            background: linear-gradient(135deg, #0084FF 0%, #00c6ff 100%);
+            color: white;
+            padding: 14px;
+            border: none;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0, 132, 255, 0.3);
+        }
+
+        .msg-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 132, 255, 0.4);
+            filter: brightness(1.1);
+        }
+
+        .msg-btn:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Top Visual Profile Section -->
+    <div class="profile-section">
+        <img src="emman.jpg" alt="Profile Picture" class="profile-img">
+        <h2>Emman Malabanan</h2>
+        <div class="subtitle">Sipsip Pozonegro at Tanggal Barado Expert</div>
+    </div>
+
+    <!-- Active Phone Numbers -->
+    <div class="contact-box">
+        <div class="contact-method">
+            <span class="network-label">Smart / TNT</span>
+            <a href="tel:09996956256">09996956256</a>
+        </div>
+        <div class="contact-method">
+            <span class="network-label">TM / Globe</span>
+            <a href="tel:09350228060">09350228060</a>
+        </div>
+    </div>
+
+    <h3>Send an Inquiry</h3>
+    
+    <!-- Beautiful Messenger Inquiry Form -->
+    <form id="inquiryForm" onsubmit="sendToMessenger(event)">
+        <div class="form-group">
+            <label for="clientName">Your Name</label>
+            <input type="text" id="clientName" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="clientPhone">Your Contact Number</label>
+            <input type="text" id="clientPhone" placeholder="Enter your mobile number" required>
+        </div>
+
+        <div class="form-group">
+            <label for="clientMessage">Your Inquiry Details</label>
+            <textarea id="clientMessage" placeholder="What are you inquiring about?" required></textarea>
+        </div>
+
+        <button type="submit" class="msg-btn">
+            <!-- Inline vector SVG chat icon -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            Send via Messenger
+        </button>
+    </form>
+</div>
+
+<script>
+function sendToMessenger(event) {
+    event.preventDefault();
+
+    const name = document.getElementById('clientName').value;
+    const phone = document.getElementById('clientPhone').value;
+    const message = document.getElementById('clientMessage').value;
+
+    // Structured plain text block
+    const templateText = `Hello! I submitted an inquiry from your website:\n\n👤 Name: ${name}\n📞 Phone: ${phone}\n✉️ Inquiry: ${message}`;
+
+    // Safely URL encode text for transit
+    const encodedText = encodeURIComponent(templateText);
+
+    // Direct automated execution path targeting your link
+    const messengerUrl = `https://m.me/192kaeFLbV?text=${encodedText}`;
+
+    // Fire application link
+    window.open(messengerUrl, '_blank');
+}
+</script>
+
+</body>
+</html>
